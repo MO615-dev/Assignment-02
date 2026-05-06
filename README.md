@@ -10,8 +10,8 @@ This project is a Sippline landing page made with HTML and CSS. The page uses th
 
 ## GitHub Repo Link
 
-Add your GitHub repository link here after pushing the project.
+https://github.com/MO615-dev/Assignment-02
 
 ## Deploy Link
 
-Add your live deployment link here after publishing the site.
+https://mo615-dev.github.io/Assignment-02/
